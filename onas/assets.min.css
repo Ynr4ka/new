@@ -1,0 +1,195 @@
+a[href="tel:+380662906734"], [href="tel:+380732906734"], [href="tel:+380986274745"] {
+	color: pink
+}
+a[href="../legal/"] {
+	color: pink
+}
+a[href="../new/"] {
+	color: pink
+}
+a[href="../buhalteri/"], [href="../"], [href="../kadru/"], [href="../intel/"], [href="../licens/"] {
+	color: pink
+}
+
+footer
+{
+	background: #313035 url("b-bg-footer.jpg") no-repeat center 0;
+	color: #fff;
+	min-height: 410px;
+	padding-top: 30px;
+	width: 100%;
+}
+@media only screen and (min-width: 1220px)
+{
+	footer
+	{
+		background-position: center -120px;
+		padding-top: 36px;
+	}
+}
+footer .e-logo
+{
+	margin-top: 3px;
+	vertical-align: top;
+}
+footer .e-btn--white
+{
+	font-size: 13px;
+	margin-left: 18px;
+	padding: 6px 0;
+	width: 135px;
+}
+footer .b-copyright-menu
+{
+	display: table;
+	width: 100%;
+}
+footer .b-copyright-menu_copyright
+{
+	display: table-cell;
+    vertical-align: top;
+    width: 35.83333%;
+}
+footer .b-copyright-menu_copyright .e-copyright_text
+{
+	font-size: 12px;
+	line-height: 18px;
+	margin-bottom: 16px;
+	margin-top: 8px;
+}
+footer .b-copyright-menu_copyright .e-copyright_address-city
+{
+	font: 500 20px 'BanderaPro', sans-serif;
+	margin-bottom: 2px;
+}
+footer .b-copyright-menu_copyright .e-copyright_address-street
+{
+	font: 400 12px 'BanderaPro', sans-serif;
+}
+footer .b-copyright-menu_menu
+{
+	vertical-align: top;
+	border-top: 1px dashed #fff;
+    padding-top: 10px;
+}
+footer .b-copyright-menu_menu .b-menu_list
+{
+	float: left;
+}
+footer .b-copyright-menu_menu .b-menu_list.b-menu_list--first
+{
+	margin-right: 5.16667%;
+	width: 125px;
+}
+footer .b-copyright-menu_menu .b-menu_list.b-menu_list--second
+{
+	margin-right: 5.16667%;
+	width: 210px;
+}
+footer .b-copyright-menu_menu .b-menu_list.b-menu_list--second-double
+{
+	margin-right: 5.16667%;
+	width: 195px;
+}
+footer .b-copyright-menu_menu .b-menu_list.b-menu_list--second-triple
+{
+	margin-right: 5.16667%;
+	width: 190px;
+}
+footer .b-copyright-menu_menu .b-menu_list.b-menu_list--second-triple2
+{
+	margin-right: 5.16667%;
+	width: 190px;
+}
+footer .b-copyright-menu_menu .b-menu_list.b-menu_list--second-simple
+{
+	margin-right: 5.16667%;
+	width: 190px;
+}
+footer .b-copyright-menu_menu .e-list_title
+{
+	font: 500 18px 'BanderaPro', sans-serif;
+	margin: 12px 0 8px;
+}
+footer .b-copyright-menu_menu .e-list_item
+{
+	margin-bottom: 6px;
+}
+footer .b-copyright-menu_menu .e-list_item a
+{
+	border-bottom: 1px solid #fff;
+	color: #fff;
+	display: inline-block;
+	font-size: 14px;
+	line-height: 1;
+}
+footer .b-copyright-menu_menu .e-list_item a:hover
+{
+	border-color: transparent;
+}
+footer .b-logos
+{
+	display: table-cell;
+    padding-left: 2.16667%;
+    vertical-align: top;
+    width: 59%;
+}
+footer .b-logos .b-logos_items
+{
+	padding-bottom: 25px;
+}
+@media only screen and (min-width: 1220px)
+{
+	footer .b-logos .b-logos_items.b-logos_items--first
+	{
+		margin-right: 65px;
+	}
+}
+@media only screen and (min-width: 1220px)
+{
+	footer .b-logos .b-logos_items.b-logos_items--float
+	{
+		float: left;
+	}
+}
+footer .b-logos .e-logos_title
+{
+	font: 500 18px 'BanderaPro', sans-serif;
+	margin-bottom: 3px;
+}
+footer .b-logos .b-logos_items-list li
+{
+	display: inline-block;
+	margin-right: 30px;
+	vertical-align: middle;
+	margin-top: 6px;
+}
+footer .b-logos .b-logos_items-list li:first-child
+{
+	margin-left: 0px;
+}
+footer .b-logos .b-logos_items--second .e-logos_title
+{
+	margin-bottom: 10px;
+}
+footer .b-logos .b-logos_items--second .b-logos_items-list li
+{
+	margin-left: 26px;
+}
+footer .b-logos .b-logos_items--second .b-logos_items-list li:first-child
+{
+	margin-left: 0px;
+}
+footer .b-logos .b-logos_items--third .e-logos_title
+{
+	margin-bottom: 9px;
+}
+footer .b-logos .b-logos_items--third .b-logos_items-list li
+{
+	margin-bottom: 10px;
+	margin-right: 30px;
+}
+footer .b-logos .b-logos_items--third .b-logos_items-list li:first-child
+{
+	margin-left: 0px;
+}
